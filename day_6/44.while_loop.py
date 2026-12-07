@@ -5,4 +5,3 @@
 # syntex:
 #     while condition :
 #         this block runs repeatedly until condition is False
-
