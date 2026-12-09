@@ -5,3 +5,4 @@ i=end
 while i >= start :
     print(i,end=" ")
     i-=1
+    
