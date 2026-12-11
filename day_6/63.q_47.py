@@ -10,3 +10,4 @@ while num>0:
     if c==0:
         print(f"{num} is prime number ")
     num-=1
+    
