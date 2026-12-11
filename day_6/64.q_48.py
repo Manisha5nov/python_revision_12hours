@@ -7,3 +7,4 @@ while num>0:
     else :
         print(f"odd {r}")
     num//=10
+    
