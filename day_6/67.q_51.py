@@ -7,3 +7,4 @@ while num>0:
         s=r
     num//=10
 print(f"smallest digit is {s}")
+
