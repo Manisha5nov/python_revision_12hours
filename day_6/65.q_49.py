@@ -6,5 +6,6 @@ while num>0:
     mul*=r
     num//=10
 print(f"multipal of digit {mul}")
+
     
     
