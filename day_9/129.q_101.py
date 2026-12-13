@@ -5,3 +5,4 @@ def check_even_odd(num):
     return "Odd"
 n=int(input("Enter a number: "))
 print(check_even_odd(n))
+
