@@ -5,3 +5,4 @@ num=int(input("enter a number ="))
 print(f"{num} raised to the power of 3 = {num**3}")
 print(f'{num}//7 ={num//7}')
 print(f'{num}%7 ={num%7}')
+
