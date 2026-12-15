@@ -8,3 +8,4 @@ total_marks=marks1+marks2+marks3
 percentage=(total_marks/300)*100
 print(f"total marks = {total_marks}")
 print(f"percentage = {percentage:.2f}")
+
